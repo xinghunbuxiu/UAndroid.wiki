@@ -1,4 +1,4 @@
-侧滑  following 跟随移动
+* 侧滑  following 跟随移动
 public class TabsActivity extends BaseActivity{
  @Override
     public void initLoad(LoadView.Builder builder) {
